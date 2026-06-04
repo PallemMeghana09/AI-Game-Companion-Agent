@@ -1,0 +1,8 @@
+{
+  "name": "Remix: AI Game Companion Agent",
+  "description": "An intelligent AI Gaming Companion that provides real-time game strategies, weapon \u0026 character builds, boss walkthroughs, achievement tracking, and live gaming news powered by Gemini Search Grounding.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
