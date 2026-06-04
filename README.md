@@ -1,4 +1,4 @@
-#AI Game Companion Agent
+# AI Game Companion Agent
 
 An intelligent, full-stack **AI Gaming Companion Agent** that delivers real-time gaming news, custom-tailored tactical builds, immersive boss walkthroughs, administrative worldbuilding controls, and a gamified experience ranking engine. Powered by React 19, Express, Tailwind CSS v4, and the **Google Gemini SDK** with Google Search Grounding.
 
